@@ -20,3 +20,4 @@ def call(String repo, String imageName, String tag, String credentialID){
           docker push ${repo}/${imageName}:${tag}
       """
 }
+}
