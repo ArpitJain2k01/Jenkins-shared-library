@@ -3,7 +3,7 @@ def call(String repo, String imageName, String tag, String credentialID){
             
   withCredentials([
       usernamePassword(
-          credentialsId: '${credentialID}',
+          credentialsId: "${credentialID}",
           usernameVariable: 'DOCKER_USER',
           passwordVariable: 'DOCKER_PASS'
       )
